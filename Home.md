@@ -16,7 +16,7 @@ Example of configarator program
 
 MMJoy supports up to 10 axis and up to 96 buttons. It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
 
-#Which version of MMJoy2 should I use?[new]
+# Which version of MMJoy2 should I use?[new]
 
 The two currently recommended versions to use with is [v20151118] and [v20160818upd1].
 
