@@ -1,11 +1,13 @@
 # What is MMJoy?
 
 MMJoy is a DIY electronics project for creation or modification of game controllers.
-The project consists of a controller (main board with a microchip), a firmware (microprogramm for the chip) and a configurator program (to setup controller parameters)
+
+It lets you program DIY boards such as Arduino, Teensy in specific ways useful for creating homemade joysticks, hotas and button boxes through the software, so you don't have to code it yourself.
+
 
 **Translated official Project Page https://translate.google.com/translate?hl=en&sl=ru&tl=en&u=https%3A%2F%2Fsites.google.com%2Fsite%2Fmmjoyproject%2Ffajly-dla-skacivania&sandbox=1**
 
-**Community page is http://simhq.com/forum/ubbthreads.php/topics/3899105/89**
+
 
 
 
@@ -14,7 +16,7 @@ Example of configarator program
 
 # What can MMJoy do?
 
-MMJoy2 is a software that lets you program DIY boards such as Arduino, Teensy in specific ways useful for creating homemade joysticks, hotas and button boxes through the software, so you don't have to code it yourself.
+MMJoy consists of a controller (main board with a microchip), a firmware (microprogramm for the chip) and a configurator program (to setup controller parameters).
 
 MMJoy supports up to 10 axis and up to 128 buttons (96 for old version). It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
 
@@ -32,3 +34,5 @@ Firmware and configurator development is performed by Vitaly Naydentsev (mega_mo
 GSM +375296588199; <br>
 ICQ 199374588; <br>
 SKYPE mega_mozg_13
+
+**Community page is http://simhq.com/forum/ubbthreads.php/topics/3899105/89**
