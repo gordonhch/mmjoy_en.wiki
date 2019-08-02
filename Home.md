@@ -14,7 +14,9 @@ Example of configarator program
 
 # What can MMJoy do?
 
-MMJoy supports up to 10 axis and up to 96 buttons. It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
+MMJoy2 is a software that lets you program DIY boards such as Arduino, Teensy in specific ways useful for creating homemade joysticks, hotas and button boxes through the software, so you don't have to code it yourself.
+
+MMJoy supports up to 10 axis and up to 128 buttons (96 for old version). It can be configured to suit individual needs to contain only necessary controls (only buttons or only axis or both)
 
 # Which version of MMJoy2 should I use?[new]
 
