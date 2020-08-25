@@ -5,7 +5,7 @@ MMJoy is a DIY electronics project for creation or modification of game controll
 It lets you program DIY boards such as Arduino, Teensy in specific ways useful for creating homemade joysticks, hotas and button boxes through the software, so you don't have to code it yourself.
 
 
-**Translated official Project Page https://translate.google.com/translate?hl=en&sl=ru&tl=en&u=https%3A%2F%2Fsites.google.com%2Fsite%2Fmmjoyproject%2Ffajly-dla-skacivania&sandbox=1**
+**Translated official Project Page & download links https://translate.google.com/translate?hl=en&sl=ru&tl=en&u=https%3A%2F%2Fsites.google.com%2Fsite%2Fmmjoyproject%2Ffajly-dla-skacivania&sandbox=1**
 
 
 
